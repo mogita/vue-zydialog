@@ -1,3 +1,5 @@
+> **Note:** This repository is archived and no longer maintained.
+
 # Vue ZyDialog
 
 [![](https://travis-ci.org/mogita/vue-zydialog.svg?branch=master)](https://travis-ci.org/mogita/vue-zydialog)
